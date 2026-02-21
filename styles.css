@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.sky {
+  position: absolute;
+  width: 100%;
+  height: 70%;
+  background: #70caee;
+  background: linear-gradient(
+    180deg,
+    rgb(17, 171, 232) 0%,
+    rgba(182, 250, 245, 1) 100%
+  );
+  animation: hightsky 15s forwards;
+}
+
+@keyframes hightsky {
+  0% {
+    background: #70caee;
+  }
+
+  25% {
+    background: #70caee;
+  }
+
+  50% {
+    background: #051853;
+  }
+
+  70% {
+    background: #02091d;
+  }
+
+  100% {
+    background: #020b28;
+  }
+}
+
+.sunmoon {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  background-color: rgb(242, 207, 7);
+  box-shadow: 0px 0px 53px 47px rgba(236, 203, 15, 0.75);
+  -webkit-box-shadow: 0px 0px 53px 47px rgba(236, 203, 15, 0.75);
+  -moz-box-shadow: 0px 0px 53px 47px rgba(236, 203, 15, 0.75);
+  bottom: 10%;
+  left: 45%;
+  animation: sunmoonrise 15s forwards;
+  z-index: 1;
+}
+
+@keyframes sunmoonrise {
+  0% {
+    bottom: 10%;
+  }
+  25% {
+    bottom: 60%;
+    background-color: rgb(236, 203, 15);
+  }
+
+  50% {
+    bottom: -80%;
+  }
+
+  70% {
+    bottom: 60%;
+    background-color: #929292;
+    background-color: rgb(138, 138, 138);
+    box-shadow: 0px 0px 40px 2px rgb(138, 138, 138);
+    -webkit-box-shadow: 0px 0px 40px 2px rgb(138, 138, 138);
+    -moz-box-shadow: 0px 0px 40px 2px rgb(138, 138, 138);
+  }
+
+  100% {
+    bottom: 60%;
+    background-color: #9f9f9f;
+    background-color: rgb(156, 156, 156);
+    box-shadow: 0px 0px 40px 2px rgb(138, 138, 138);
+    -webkit-box-shadow: 0px 0px 40px 2px rgb(138, 138, 138);
+    -moz-box-shadow: 0px 0px 40px 2px rgb(138, 138, 138);
+  }
+}
+
+.grass {
+  width: 100%;
+  height: 30%;
+  background-color: rgb(17, 124, 19);
+  position: absolute;
+  bottom: 0;
+
+  box-shadow: -2px -9px 29px -2px rgb(17, 124, 19);
+  -webkit-box-shadow: -2px -9px 29px -2px rgb(17, 124, 19);
+  -moz-box-shadow: -2px -9px 29px -2px rgb(17, 124, 19);
+}
+
+.kids {
+  position: absolute;
+  bottom: 30%;
+  left: -25%;
+  animation: kidsmove 6s ease-in-out;
+  width: 100%;
+}
+
+@keyframes kidsmove {
+  0% {
+    bottom: 29%;
+    left: -25%;
+  }
+
+  50% {
+    bottom: 29%;
+    left: -20%;
+    transform: translateX(70%);
+  }
+
+  100% {
+    transform: translateX(130%);
+  }
+}
+
+.stars {
+  width: 100%;
+  height: 60%;
+}
+
+.star {
+  position: absolute;
+  color: rgb(15, 91, 214);
+  font-size: 30px;
+  text-shadow: 0px 0px 22px rgba(16, 125, 222, 0.65);
+  opacity: 0;
+  animation: staron 12s forwards;
+}
+
+@keyframes staron {
+  0% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  70% {
+    opacity: 0;
+    text-shadow: 0px 0px 12px rgba(16, 125, 222, 0.65);
+  }
+
+  100% {
+    opacity: 1;
+    text-shadow: 0px 0px 12px rgba(16, 125, 222, 0.65);
+  }
+}
+
+.ball {
+  border-radius: 50%;
+  position: relative;
+  animation: moveBounce 3s forwards;
+  bottom: 0;
+}
+
+@keyframes moveBounce {
+  0% {
+    left: 0;
+    transform: translateY(0);
+  }
+
+  25% {
+    transform: translateY(-30px);
+  }
+
+  50% {
+    transform: translateY(0px);
+    transform: rotate(180deg);
+  }
+
+  75% {
+    transform: translateY(-30px);
+    transform: rotate(360deg);
+  }
+
+  100% {
+    transform: translateY(0);
+    transform: rotate(720deg);
+  }
+}
